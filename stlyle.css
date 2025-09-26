@@ -1,0 +1,147 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+header {
+  text-align: center;
+  padding: 10px;
+}
+
+.logo {
+  width: 80%;
+  max-width: 150px;
+  height: auto;
+  border-radius: 20px;
+}
+
+.titulo {
+  font-size: 24px;
+  color: #100202;
+  margin: 10px 0;
+}
+
+/* Carrossel responsivo */
+.carrossel {
+  position: relative;
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slides img {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Cards responsivos */
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 0 10px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #e60000;
+  margin: 10px 0;
+}
+
+.btn {
+  margin-top: auto;
+  padding: 8px;
+  background: #0bca04;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+/* Footer */
+footer {
+  background-color: rgb(253, 240, 7);
+  padding: 15px 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  color: #000;
+  text-decoration: none;
+}
+
+.footer-links li a:hover {
+  text-decoration: underline;
+}
+
+/* Media queries para telas pequenas */
+@media (max-width: 480px) {
+  .titulo {
+    font-size: 20px;
+  }
+
+  .card img {
+    height: 150px;
+  }
+
+  .btn {
+    padding: 6px;
+    font-size: 14px;
+  }
+}
